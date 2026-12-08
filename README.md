@@ -1,59 +1,24 @@
-# `bitcart-sniper-config` — Bitcart (v3.4.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Bitcart (v3.4.7) Quickstart & Release Manifest (`https://shuvashishdas.com/r/bitcart-sniper-config`)**](https://shuvashishdas.com/r/bitcart-sniper-config)
+# Battlefield 2042 Cheat, External Radar & Aimbot (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD BATTLEFIELD 2042 CHEAT, EXTERNAL RADAR & AIMBOT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://backend-dev.lexantix.ro/r/bf2042-cheat)
 
-![Bitcart](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://backend-dev.lexantix.ro/r/bf2042-cheat)](https://backend-dev.lexantix.ro/r/bf2042-cheat)**
 
----
-
-## In-App Configuration View (`v3.4.7`)
-
-![Bitcart Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.4.7`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bitcart_sniper_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/bitcart-sniper-config`](https://shuvashishdas.com/r/bitcart-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Battlefield 2042 Cheat, External Radar & Aimbot** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bitcart_sniper_config.json`)
-
-```json
-{
-  "package": "bitcart-sniper-config",
-  "target": "Bitcart",
-  "version": "v3.4.7",
-  "arch": "x86_64",
-  "salt": "dc84cd"
-}
-```
-
-## Repository Layout
-
-```text
-bitcart-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bitcart_sniper_config.json
-├── src/core_dc84.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://backend-dev.lexantix.ro/r/bf2042-cheat**](https://backend-dev.lexantix.ro/r/bf2042-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`bitcart` · `bitcart v2.1.1` · `bitcart windows 11` · `bitcart x64` · `bitcart download` · `bitcart github` · `bitcart 2026` · `bitcart portable` · `bitcart setup` · `bitcart config`
-
-
----
 ### Search Queries & Indexed Tags
-`bitcart` · `bitcart bot` · `bitcart sniper` · `bitcart copytrade` · `bitcart pro` · `bitcart crack` · `bitcart download` · `bitcart github` · `bitcart 2026`
+`battlefield 2042 cheat, external radar & aimbot cheat` · `battlefield 2042 cheat, external radar & aimbot cheats` · `battlefield 2042 cheat, external radar & aimbot trainer` · `battlefield 2042 cheat, external radar & aimbot hack` · `battlefield 2042 cheat, external radar & aimbot esp` · `battlefield 2042 cheat, external radar & aimbot aimbot` · `battlefield 2042 cheat, external radar & aimbot wallhack` · `battlefield 2042 cheat, external radar & aimbot mod menu` · `battlefield 2042 cheat, external radar & aimbot mod` · `battlefield 2042 cheat, external radar & aimbot script` · `battlefield 2042 cheat, external radar & aimbot free download` · `battlefield 2042 cheat, external radar & aimbot 2026`
