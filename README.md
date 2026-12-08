@@ -1,6 +1,6 @@
 # `bitcart-sniper-config` — Bitcart (v3.4.7 · Windows 10/11 x64)
 
-### [**📘 Bitcart (v3.4.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Bitcart (v3.4.7) Quickstart & Release Manifest (`https://shuvashishdas.com/r/bitcart-sniper-config`)**](https://shuvashishdas.com/r/bitcart-sniper-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bitcart_sniper_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://shuvashishdas.com/r/bitcart-sniper-config`](https://shuvashishdas.com/r/bitcart-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ bitcart-sniper-config/
 ## Search Tags & Related Queries
 
 `bitcart` · `bitcart v2.1.1` · `bitcart windows 11` · `bitcart x64` · `bitcart download` · `bitcart github` · `bitcart 2026` · `bitcart portable` · `bitcart setup` · `bitcart config`
+
+
+---
+### Search Queries & Indexed Tags
+`bitcart` · `bitcart bot` · `bitcart sniper` · `bitcart copytrade` · `bitcart pro` · `bitcart crack` · `bitcart download` · `bitcart github` · `bitcart 2026`
