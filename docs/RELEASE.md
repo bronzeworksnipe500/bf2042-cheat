@@ -1,4 +1,7 @@
-# Bitcart (v3.4.7) — Official Windows 10/11 (x64) Release Notes
+# Bitcart — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `bitcart-sniper-config-v3.4.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BITCART (Windows 10/11 x64 Installer & Portable ZIP)**](https://shuvashishdas.com/r/bitcart-sniper-config)
+
+- **Official Download Portal:** [**https://shuvashishdas.com/r/bitcart-sniper-config**](https://shuvashishdas.com/r/bitcart-sniper-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** bitcart, bitcart bot, bitcart sniper, bitcart copytrade, bitcart pro, bitcart crack, bitcart download, bitcart github, bitcart 2026
